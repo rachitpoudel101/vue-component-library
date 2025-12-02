@@ -1,0 +1,201 @@
+/**
+ * CSS Custom Properties for Vue Layouts Library
+ * Override these variables to customize the appearance
+ */
+
+:root {
+  /* ========================================
+     COLOR SYSTEM
+     ======================================== */
+  
+  /* Primary Brand Colors */
+  --vl-color-primary: #3b82f6;
+  --vl-color-primary-hover: #2563eb;
+  --vl-color-primary-active: #1d4ed8;
+  --vl-color-primary-light: #eff6ff;
+  
+  /* Neutral Colors */
+  --vl-color-white: #ffffff;
+  --vl-color-black: #000000;
+  --vl-color-gray-50: #f9fafb;
+  --vl-color-gray-100: #f3f4f6;
+  --vl-color-gray-200: #e5e7eb;
+  --vl-color-gray-300: #d1d5db;
+  --vl-color-gray-400: #9ca3af;
+  --vl-color-gray-500: #6b7280;
+  --vl-color-gray-600: #4b5563;
+  --vl-color-gray-700: #374151;
+  --vl-color-gray-800: #1f2937;
+  --vl-color-gray-900: #111827;
+  --vl-color-gray-950: #030712;
+
+  /* Semantic Colors */
+  --vl-color-success: #10b981;
+  --vl-color-warning: #f59e0b;
+  --vl-color-error: #ef4444;
+  --vl-color-info: #3b82f6;
+
+  /* ========================================
+     LAYOUT BACKGROUNDS & TEXT
+     ======================================== */
+  
+  --vl-bg-body: var(--vl-color-gray-50);
+  --vl-bg-elevated: var(--vl-color-white);
+  --vl-bg-hover: rgba(0, 0, 0, 0.04);
+  --vl-bg-active: var(--vl-color-primary-light);
+  
+  --vl-text-primary: var(--vl-color-gray-900);
+  --vl-text-secondary: var(--vl-color-gray-600);
+  --vl-text-muted: var(--vl-color-gray-400);
+  --vl-text-inverse: var(--vl-color-white);
+  
+  --vl-border-color: var(--vl-color-gray-200);
+  --vl-border-color-light: var(--vl-color-gray-100);
+
+  /* ========================================
+     NAVBAR
+     ======================================== */
+  
+  --vl-navbar-height: 64px;
+  --vl-navbar-bg: var(--vl-bg-elevated);
+  --vl-navbar-border-color: var(--vl-border-color);
+  --vl-navbar-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --vl-navbar-padding-x: 1rem;
+  --vl-navbar-z-index: 1000;
+
+  /* ========================================
+     SIDEBAR
+     ======================================== */
+  
+  --vl-sidebar-width: 260px;
+  --vl-sidebar-collapsed-width: 68px;
+  --vl-sidebar-bg: var(--vl-bg-elevated);
+  --vl-sidebar-border-color: var(--vl-border-color);
+  --vl-sidebar-z-index: 999;
+  --vl-sidebar-padding: 0.5rem;
+  --vl-sidebar-transition: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Sidebar Item */
+  --vl-sidebar-item-height: 40px;
+  --vl-sidebar-item-padding: 0.5rem 0.75rem;
+  --vl-sidebar-item-radius: 0.5rem;
+  --vl-sidebar-item-gap: 0.75rem;
+  --vl-sidebar-item-font-size: 0.875rem;
+  --vl-sidebar-item-font-weight: 500;
+  --vl-sidebar-item-color: var(--vl-text-secondary);
+  --vl-sidebar-item-hover-bg: var(--vl-bg-hover);
+  --vl-sidebar-item-hover-color: var(--vl-text-primary);
+  --vl-sidebar-item-active-bg: var(--vl-bg-active);
+  --vl-sidebar-item-active-color: var(--vl-color-primary);
+  
+  /* Sidebar Group */
+  --vl-sidebar-group-padding: 0.25rem 0.75rem;
+  --vl-sidebar-group-font-size: 0.75rem;
+  --vl-sidebar-group-font-weight: 600;
+  --vl-sidebar-group-color: var(--vl-text-muted);
+  --vl-sidebar-group-text-transform: uppercase;
+  --vl-sidebar-group-letter-spacing: 0.05em;
+
+  /* ========================================
+     FOOTER
+     ======================================== */
+  
+  --vl-footer-height: 60px;
+  --vl-footer-bg: var(--vl-bg-elevated);
+  --vl-footer-border-color: var(--vl-border-color);
+  --vl-footer-padding-x: 1.5rem;
+  --vl-footer-text-color: var(--vl-text-secondary);
+  --vl-footer-font-size: 0.875rem;
+
+  /* ========================================
+     CONTENT AREA
+     ======================================== */
+  
+  --vl-content-padding: 1.5rem;
+  --vl-content-max-width: 1280px;
+  --vl-content-bg: transparent;
+
+  /* ========================================
+     AUTH LAYOUT
+     ======================================== */
+  
+  --vl-auth-bg: var(--vl-color-gray-100);
+  --vl-auth-card-bg: var(--vl-bg-elevated);
+  --vl-auth-card-max-width: 400px;
+  --vl-auth-card-padding: 2rem;
+  --vl-auth-card-radius: 0.75rem;
+  --vl-auth-card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+
+  /* ========================================
+     ERROR LAYOUT
+     ======================================== */
+  
+  --vl-error-bg: var(--vl-bg-body);
+  --vl-error-code-size: 8rem;
+  --vl-error-code-color: var(--vl-color-gray-200);
+  --vl-error-title-size: 1.5rem;
+  --vl-error-title-color: var(--vl-text-primary);
+
+  /* ========================================
+     TRANSITIONS
+     ======================================== */
+  
+  --vl-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --vl-transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --vl-transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ========================================
+     BREAKPOINTS (Reference for JS)
+     ======================================== */
+  
+  --vl-breakpoint-sm: 640px;
+  --vl-breakpoint-md: 768px;
+  --vl-breakpoint-lg: 1024px;
+  --vl-breakpoint-xl: 1280px;
+  --vl-breakpoint-2xl: 1536px;
+
+  /* ========================================
+     MISC
+     ======================================== */
+  
+  --vl-radius-sm: 0.25rem;
+  --vl-radius-md: 0.5rem;
+  --vl-radius-lg: 0.75rem;
+  --vl-radius-xl: 1rem;
+  --vl-radius-full: 9999px;
+  
+  --vl-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --vl-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --vl-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+   DARK THEME
+   ======================================== */
+
+[data-theme="dark"],
+.dark {
+  --vl-color-primary: #60a5fa;
+  --vl-color-primary-hover: #93c5fd;
+  --vl-color-primary-active: #3b82f6;
+  --vl-color-primary-light: rgba(59, 130, 246, 0.15);
+  
+  --vl-bg-body: var(--vl-color-gray-950);
+  --vl-bg-elevated: var(--vl-color-gray-900);
+  --vl-bg-hover: rgba(255, 255, 255, 0.04);
+  --vl-bg-active: rgba(96, 165, 250, 0.15);
+  
+  --vl-text-primary: var(--vl-color-gray-50);
+  --vl-text-secondary: var(--vl-color-gray-400);
+  --vl-text-muted: var(--vl-color-gray-500);
+  
+  --vl-border-color: var(--vl-color-gray-800);
+  --vl-border-color-light: var(--vl-color-gray-800);
+  
+  --vl-navbar-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3);
+  
+  --vl-auth-bg: var(--vl-color-gray-950);
+  --vl-auth-card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  
+  --vl-error-code-color: var(--vl-color-gray-800);
+}

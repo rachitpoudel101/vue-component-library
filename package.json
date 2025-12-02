@@ -1,0 +1,70 @@
+{
+  "name": "@starter/vue-layouts",
+  "version": "0.1.0",
+  "description": "A professional Vue 3 layout component library with DashboardLayout, AuthLayout, PublicLayout, and reusable UI components",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/vue-layouts.umd.cjs",
+  "module": "./dist/vue-layouts.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/vue-layouts.js",
+      "require": "./dist/vue-layouts.umd.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:only": "vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "peerDependenciesMeta": {
+    "vue-router": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "typescript": "~5.6.0",
+    "vite": "^5.4.11",
+    "vite-plugin-dts": "^4.3.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.4.5",
+    "vue-tsc": "^2.1.10"
+  },
+  "keywords": [
+    "vue",
+    "vue3",
+    "layout",
+    "components",
+    "sidebar",
+    "navbar",
+    "dashboard",
+    "admin",
+    "ui",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": ""
+}
